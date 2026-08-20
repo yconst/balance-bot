@@ -21,7 +21,7 @@ A basic script for training a Deep-Q agent:
 
     def main():
         env = gym.make("balancebot-v0")
-        model = deepq.models.mlp([16, 12])
+        model = deepq.models.DQNFactory(hid_sizes=[16, 12])
         act = deepq.learn(
             env,
             q_func=model,
